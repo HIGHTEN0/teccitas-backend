@@ -1,0 +1,11 @@
+{
+  "name": "teccitas-backend",
+  "version": "1.0.0",
+  "description": "Backend para notificaciones push de TecCitas",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "expo-server-sdk": "^3.7.0"
+  }
+}
